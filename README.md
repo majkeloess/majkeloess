@@ -1,2 +1,5 @@
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7f47b9f2-cc9c-4bf4-8ec5-cf89a0beef2f" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+  <img width="100%" alt="majkeloess" src="banner-light.svg">
+</picture>
