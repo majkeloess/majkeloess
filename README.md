@@ -5,3 +5,4 @@
     <img width="100%" alt="majkeloess — majkeloess.dev" src="banner-light.svg">
   </picture>
 </a>
+

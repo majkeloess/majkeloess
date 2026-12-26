@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="majkeloess">
+  <title>majkeloess — majkeloess.dev</title>
   <defs>
     <!-- Giant planet geometry: arc peaks at y=215 in center, curves down cleanly toward bottom corners -->
     <clipPath id="planet-clip">
